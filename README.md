@@ -1,5 +1,11 @@
 # MICROKERNEL-X
 
+[**Open the Cortex-M project ↗**](https://balu2004naidu-hue007.github.io/#kernel) · [Engineering portfolio](https://balu2004naidu-hue007.github.io/)
+
+Follow one context switch from the scheduler to the saved register state. The interactive lab runs WebAssembly. The ARM results come from a separate QEMU test.
+
+[Launch the live lab](https://balu2004naidu-hue007.github.io/MICROKERNEL-X/live.html) · [Build and test](#build-and-test) · [Recorded results](#validated-results) · [CI runs](https://github.com/balu2004naidu-hue007/MICROKERNEL-X/actions)
+
 **An experimental C microkernel / RTOS-style project with a Cortex-M4 context-switching port.**
 
 <p align="center">
